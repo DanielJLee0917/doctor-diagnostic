@@ -7,8 +7,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Planned
-- Windows native collector and remediation backend (`src-tauri/src/platform/windows/`)
-- Signed and notarized macOS & Windows release builds with optional auto-updates
+- Signed and notarized macOS & Windows release builds with optional one-click auto-updates
+
+## [0.2.0] — 2026-12-02
+
+### Added
+- **Windows 10 / 11 Native Support**: Full Windows backend (`src-tauri/src/platform/windows/`) with WMI hardware/SMART/battery/ACPI thermal & fan sensors, Registry app inventory and Recycle Bin leftover cleanup, Windows Event Viewer crash analyzer, reversible `HKCU\...\Run` startup manager, Windows Defender/Firewall/BitLocker protection checkup, 8-tile Windows Troubleshooter, and `.exe` (NSIS) / `.msi` installers.
+- **Privacy-First In-App Update Checker**: Opt-in *"Check for app updates on launch"* toggle and manual **Check for updates** button in Settings with a dismissible **Update available** banner pointing directly to GitHub Releases.
+- **Dynamic macOS Dock Icon**: Automatically switches the macOS Dock icon between Classic, Glass Light, and Glass Dark based on your in-app theme and macOS appearance.
+- **OS-Aware Interface**: Automatically adapts device terminology, modifier keys (`⌘` vs. `Ctrl+`), Trash/Recycle Bin labels, and System Settings deep links between macOS and Windows.
 
 ## [0.1.0] — 2026-12-01
 

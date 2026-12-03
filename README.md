@@ -11,7 +11,7 @@
 **Your computer's checkup.**  
 A calm, 100% local desktop health checkup, hardware self-test, and safe tune-up app — built with **Tauri v2**, **Rust**, **React**, and **TypeScript**.
 
-**macOS 12+ (Apple Silicon & Intel)** · **Windows (Coming Soon)** · **100% Local & Zero Telemetry**
+**macOS 12+ (Apple Silicon & Intel)** · **Windows 10 / 11 (64-bit)** · **100% Local & Zero Telemetry**
 
 </div>
 
@@ -31,7 +31,9 @@ No terminal or technical setup required — pick the version for your computer:
   <img src="docs/badges/download-mac-x64.svg" alt="Download for Mac (Intel x64)" height="48" />
 </a>
 &nbsp;&nbsp;
-<img src="docs/badges/download-windows-soon.svg" alt="Windows Coming Soon (Phase 2)" height="48" />
+<a href="../../releases/latest">
+  <img src="docs/badges/download-windows-x64.svg" alt="Download for Windows 10/11 (64-bit)" height="48" />
+</a>
 
 </div>
 
@@ -44,12 +46,10 @@ No terminal or technical setup required — pick the version for your computer:
 
 </details>
 
-### Easy 3-Step Install (macOS)
+### Easy 3-Step Install
 
-1. Click your green **Download** button above and select the `.dmg` file from the latest release.
-2. Open the downloaded `.dmg` and drag **Doctor Diagnostic** into your **Applications** folder.
-3. Open **Applications** and double-click **Doctor Diagnostic**.  
-   *(If macOS says the app is from an unidentified developer, **right-click** the app icon → click **Open** → click **Open** again.)*
+- **macOS:** Click your green **Download** button above → open the `.dmg` and drag **Doctor Diagnostic** into **Applications** → double-click to open. *(If macOS says the app is from an unidentified developer, **right-click** the app icon → click **Open** → click **Open** again.)*
+- **Windows 10 / 11:** Click **Download for Windows** → run the `x64-setup.exe` (or `.msi`) installer → launch **Doctor Diagnostic** from the Start Menu. *(If Windows SmartScreen prompts on first run, click **More info → Run anyway**.)*
 
 ---
 
@@ -125,7 +125,7 @@ For technical interviews and engineering reviews:
 ## Roadmap
 
 - [x] **Phase 1 — macOS Native App (`v0.1.0`):** Simple & Advanced modes, Classic & Glass themes, live telemetry, hardware self-tests, crash log analyzer, parallel app uninstaller, and safety/rollback core.
-- [ ] **Phase 2 — Windows Support:** Native Windows collectors and remediations in `src-tauri/src/platform/windows/` (CPU/fan sensors, startup apps, Windows Defender/BitLocker checkup, and `.msi` / `.exe` installers).
+- [x] **Phase 2 — Windows Support & Update Checks (`v0.2.0`):** Native Windows 10/11 collectors and remediations in `src-tauri/src/platform/windows/` (ACPI CPU/fan sensors, Registry app cleanup, Event Viewer crash analyzer, startup manager, Defender/Firewall/BitLocker checkup, `.exe`/`.msi` installers) plus opt-in in-app update checking.
 - [ ] **Phase 3 — Distribution Polish:** Apple Developer code signing & notarization, Windows Authenticode signing, and optional automatic updates.
 
 ---

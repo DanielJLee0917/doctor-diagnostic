@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.2] — 2026-12-02
+
+### Added
+- **Persistent macOS App Icon Sync**: Switching between Classic, Glass Light, and Glass Dark now updates the `.app` bundle icon via `NSWorkspace` so **Applications, Finder, and Spotlight** stay in sync with the Dock icon even after quitting.
+
 ## [0.2.1] — 2026-12-02
 
 ### Added

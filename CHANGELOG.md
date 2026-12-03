@@ -7,7 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Planned
-- Signed and notarized macOS & Windows release builds with optional one-click auto-updates
+- Signed and notarized macOS & Windows release builds
+
+## [0.2.1] — 2026-12-02
+
+### Added
+- **Signed Automatic Updates on Launch**: Integrated `tauri-plugin-updater` and `tauri-plugin-process` with minisign cryptographic verification and automated `latest.json` publishing in GitHub Releases.
+- **True 1-Click Direct Downloads**: Stable, version-free installer URLs (`Doctor-Diagnostic-Mac-AppleSilicon.dmg`, `Doctor-Diagnostic-Mac-Intel.dmg`, and `Doctor-Diagnostic-Windows-Setup.exe`) linked directly from the README download buttons.
 
 ## [0.2.0] — 2026-12-02
 

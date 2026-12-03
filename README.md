@@ -19,19 +19,19 @@ A calm, 100% local desktop health checkup, hardware self-test, and safe tune-up 
 
 ## Download
 
-No terminal or technical setup required — pick the version for your computer:
+Click the button for your computer to start downloading immediately:
 
 <div align="center">
 
-<a href="../../releases/latest">
+<a href="../../releases/latest/download/Doctor-Diagnostic-Mac-AppleSilicon.dmg">
   <img src="docs/badges/download-mac-arm64.svg" alt="Download for Mac (Apple Silicon M1-M4)" height="48" />
 </a>
 &nbsp;&nbsp;
-<a href="../../releases/latest">
+<a href="../../releases/latest/download/Doctor-Diagnostic-Mac-Intel.dmg">
   <img src="docs/badges/download-mac-x64.svg" alt="Download for Mac (Intel x64)" height="48" />
 </a>
 &nbsp;&nbsp;
-<a href="../../releases/latest">
+<a href="../../releases/latest/download/Doctor-Diagnostic-Windows-Setup.exe">
   <img src="docs/badges/download-windows-x64.svg" alt="Download for Windows 10/11 (64-bit)" height="48" />
 </a>
 
@@ -41,15 +41,28 @@ No terminal or technical setup required — pick the version for your computer:
 <summary><strong>Not sure which Mac you have? (3-second check)</strong></summary>
 
 1. Click the **Apple menu ()** in the top-left corner of your screen and choose **About This Mac**.
-2. If you see **Chip: Apple M1 / M2 / M3 / M4**, download **Apple Silicon** (`aarch64.dmg`).
-3. If you see **Processor: Intel**, download **Intel** (`x64.dmg`).
+2. If you see **Chip: Apple M1 / M2 / M3 / M4**, click **Apple Silicon**.
+3. If you see **Processor: Intel**, click **Intel**.
 
 </details>
 
-### Easy 3-Step Install
+### Easy Install
 
-- **macOS:** Click your green **Download** button above → open the `.dmg` and drag **Doctor Diagnostic** into **Applications** → double-click to open. *(If macOS says the app is from an unidentified developer, **right-click** the app icon → click **Open** → click **Open** again.)*
-- **Windows 10 / 11:** Click **Download for Windows** → run the `x64-setup.exe` (or `.msi`) installer → launch **Doctor Diagnostic** from the Start Menu. *(If Windows SmartScreen prompts on first run, click **More info → Run anyway**.)*
+#### macOS (First-Time Setup)
+1. Click your green **Download for Mac** button above (**Apple Silicon** or **Intel**).
+2. Open the downloaded `.dmg` file and drag **Doctor Diagnostic** into your **Applications** folder.
+3. **One-time macOS unlock (takes 10 seconds):** Because Doctor Diagnostic is an independent release not yet signed with a paid Apple Developer ID, macOS may show a popup saying *"Doctor Diagnostic is damaged and can't be opened"* on first launch. The app is completely fine — clear the browser download tag once:
+   - Press **⌘ + Space**, type **Terminal**, and press **Enter**.
+   - Copy and paste this line into Terminal, then press **Enter**:
+     ```bash
+     xattr -cr "/Applications/Doctor Diagnostic.app"
+     ```
+   - Close Terminal and open **Doctor Diagnostic** from **Applications**. You only need to do this once — future updates install automatically inside the app.
+
+#### Windows 10 / 11
+1. Click **Download for Windows** above to download `Doctor-Diagnostic-Windows-Setup.exe`.
+2. Double-click the installer and follow the quick setup prompts. *(If Windows SmartScreen prompts on first run, click **More info → Run anyway**.)*
+3. Launch **Doctor Diagnostic** from the Start Menu.
 
 ---
 

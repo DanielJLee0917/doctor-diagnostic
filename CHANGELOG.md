@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.4] — 2026-12-29
+
+### Fixed
+- **Accurate Device Names on All Macs & Windows PCs**: Expanded `mac_models.json` to 107 Intel and Apple Silicon Macs (including `MacBookAir8,2` → `MacBook Air (Retina, 13-inch, 2019)`), added a 5-layer OS fallback chain (`ioreg`, System Information cache, `SIMachineAttributes.plist`, `system_profiler`, and clean family/backup labels like `This Mac`), filtered OEM placeholders and Lenovo SKUs on Windows (falling back to `Windows PC`), and widened the header device badge.
+
 ## [0.2.3] — 2026-12-29
 
 ### Added

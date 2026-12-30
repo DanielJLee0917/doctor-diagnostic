@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.3] — 2026-12-29
+
+### Added
+- **Selective Fix Application**: The safe fix confirmation modal now lets you choose which fixes to apply—all fixes start checked by default, with individual checkboxes, **Select all** / **Unselect all** controls, a live selection count, and deferred macOS administrator prompts that only appear if a selected fix requires permission.
+
 ## [0.2.2] — 2026-12-02
 
 ### Added

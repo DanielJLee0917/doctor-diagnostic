@@ -9,6 +9,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.5] — 2026-12-29
+
+### Added
+- **Full Windows Diagnostic & Fix Parity**: Expanded Windows checkups to all 6 diagnostic categories (Registry Run + `shell:startup` folder startup items, memory pressure with polite close, Temp + browser/Discord cache cleanup, low disk space, all network verdicts, Power Saver on AC), native UAC elevation for Windows Audio/Bluetooth/Print Spooler fixes, real Windows Energy Saver threshold blending, live Windows Update reboot & OneDrive/File History backup detection, and 120ms CPU delta sampling.
+- **Battery Care Guardrails & Unified Scoring**: Health Score now factors Protection findings and laptop battery wear (`<80%`, `<65%`, `<50%`), aligns HealthRing color bands, and surfaces a Battery Care Guardrail in Performance Modes with 1-click Battery Saver blending and longevity tips when battery health drops below 80%.
+- **System File Integrity Check**: Added a 1-click **Check system files** tool in Advanced Quick Diagnostic Tools (runs elevated `DISM /Online /Cleanup-Image /RestoreHealth` + `sfc /scannow` on Windows, or read-only `diskutil verifyVolume /` on macOS).
+- **App Updates Workbench (`winget` / Homebrew)**: Added an **App updates** tab in Advanced mode that checks outdated apps and upgrades them individually with strict package-ID validation.
+- **Battery Health & Thermal History**: Extended local SQLite checkup history to track battery capacity % and thermal state alongside Health Score and free space.
+- **Proactive Weekly Checkup Reminder**: Wired the Weekly checkup reminder setting to surface a calm, dismissible reminder banner (and optional local notification) if over 7 days have passed, free space drops below 15%, or high-priority issues appear.
+
+### Improved
+- **Computer Vitals Rating Legend**: Redesigned the rating scale inside expanded Computer Vitals with a cleaner 4-segment visual spectrum bar and softer active tier card.
+
 ## [0.2.4] — 2026-12-29
 
 ### Fixed

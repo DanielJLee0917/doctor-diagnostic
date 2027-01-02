@@ -9,6 +9,39 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.7] — 2027-01-01
+
+### Fixed
+- **Windows startup items could be lost**: Turning off several startup items at once kept only the last one for undo, and turning one back on could clear the other entries in the Windows startup list. Each item is now copied, verified, and only then moved. If you used this on Windows in an earlier version, check Settings → Apps → Startup for anything missing.
+- **Fixes that said "done" but weren't**: SSD TRIM, Fast Startup and print queue fixes could report success without having permission to make the change. Every step is now checked, and Windows asks for permission when it is needed.
+- **Visual effects fix reset other settings**: It no longer clears dark mode, accent color or window text settings, and undo restores exactly what was there before.
+- **Startup folder undo**: Shortcuts turned off from the Startup folder can now be turned back on with Undo.
+- **Lighter on Windows**: Live vitals no longer start PowerShell every few seconds, and pause while the window is minimized.
+- **Accurate encryption, firewall and Secure Boot status** without administrator rights.
+- **"Mac permission needed" no longer appears on Windows.**
+- Fixed a build error that prevented v0.2.6 installers from being created.
+
+### Added
+- **Windows speed checks**: Processor speed caps, battery-saving power mode while plugged in, heat or charger slowdowns, drive errors and timeouts, disabled SSD upkeep, missing page file, apps that start for all users, Razer background apps, and long stretches without a restart. "Computer is slow" now looks for the cause on your PC first.
+- **Automatic monthly tune-up (Windows, off by default)**: Clears old temporary files to the Recycle Bin and runs a checkup about once a month while plugged in, with nothing left running in between.
+
+### Improved
+- Temporary file cleanup leaves recent files alone and no longer counts space as freed before the Recycle Bin is emptied.
+- OneDrive, antivirus, password managers and audio or touchpad helpers are never included in one-click startup cleanup.
+- "Fix all" no longer closes open apps or changes how Windows looks.
+- Clearer Secure Boot and dual-drive guidance, including saving your BitLocker recovery key first.
+
+## [0.2.6] — 2026-12-31
+
+### Added
+- **Optional Menu Bar / System Tray Quick Vitals**: Opt-in native Tauri tray icon (Settings → Menu bar / System tray quick vitals, off by default) displaying live Health Score, CPU, and RAM status with quick **Open Doctor Diagnostic**, **Run Checkup**, and **Quit** actions.
+- **Visual 30-Day Health & Battery Trend**: Interactive SVG trend chart with metric switcher (**Health Score**, **Battery Health**, **Free Space**), point hover readout, and net delta pill—available in **Settings → Checkup history & 30-day trends** and as a compact collapsible card on the **Simple Checkup** screen once 2+ checkups are logged.
+- **Before vs. After Fix Summary**: Automatically compares Health Score, free storage, and open issues before and after applying fixes, surfacing a calm dismissible **Fix Impact Summary** banner with score delta, space reclaimed, and items resolved.
+- **Batch "Update all" in App Updates**: Added an **Update all (N)** sequential upgrade action with per-row progress in the Advanced **App updates** panel (`winget` / Homebrew) and a live count badge on the **App updates** tab.
+
+### Improved
+- **Cross-Platform Polish**: Made Settings copy, quick-fix permissions card (native Windows UAC vs. macOS allowlisted permission), local database fallback path (`%LOCALAPPDATA%\DoctorDiagnostic`), Fix Confirm modal elevation pill, Startup Services reveal tooltip, and Hardware Self-Test mic/camera privacy deep links fully OS-aware across macOS and Windows.
+
 ## [0.2.5] — 2026-12-29
 
 ### Added

@@ -9,6 +9,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Planned
 - Signed and notarized macOS & Windows release builds
 
+## [0.2.8] — 2027-01-01
+
+### Added
+- **Permissions that stick on Mac**: The app is now signed with one permanent certificate, so macOS can recognize each update as the same app. You will be asked once more on this version, and later updates should not ask again.
+- **Clear reasons in Mac permission prompts**: Each prompt now says what the access is for.
+- **New menu bar icon on Mac**: A simple heartbeat line that matches the menu bar in light and dark mode.
+
+### Improved
+- **Less waiting during checkups**: Independent checks now run at the same time on Mac and Windows instead of one after another.
+- **Fewer permission prompts**: The app only looks through other apps' data when you open the Apps tab.
+- Cache cleanup on Mac now explains that space comes back after you empty the Trash.
+
+### Fixed
+- **False "Wi-Fi unreachable" or "internet down" warnings** on school, office and hotel networks that block ping.
+- Changing the theme no longer modifies the installed Mac app. The Dock icon still follows your theme while the app is open.
+
 ## [0.2.7] — 2027-01-01
 
 ### Fixed
